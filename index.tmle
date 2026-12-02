@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurora Coffee | Shop</title>
+  <link rel="stylesheet" href="products.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">AURORA ☕</a>
+    <nav>
+      <a href="index.html">خانه | Home</a>
+      <a href="products.html">فروشگاه | Shop</a>
+      <a href="#about">درباره ما | About</a>
+    </nav>
+    <button id="langBtn">EN</button>
+    <button id="cartBtn">🛒 <span id="cartCount">0</span></button>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <span class="subtitle">WELCOME TO AURORA COFFEE</span>
+      <h1 id="heroTitle">عطر زندگی در هر فنجان</h1>
+      <p id="heroDesc">به دنیای قهوه‌های خاص و دانه‌های تازه‌برشت خوش آمدی.</p>
+      <a href="#products" class="hero-btn" id="shopBtn">مشاهده محصولات</a>
+    </div>
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1000&q=85" alt="Coffee">
+    </div>
+  </section>
+
+  <section class="products" id="products">
+    <div class="section-title">
+      <span>OUR COLLECTION</span>
+      <h2 id="productsTitle">انتخابی از بهترین قهوه‌ها</h2>
+      <p id="productsDesc">طعم مورد علاقه‌ات را پیدا کن.</p>
+    </div>
+
+    <div class="filters">
+      <button class="filter active" data-filter="all">همه | All</button>
+      <button class="filter" data-filter="espresso">اسپرسو</button>
+      <button class="filter" data-filter="turkish">قهوه ترک</button>
+      <button class="filter" data-filter="french">فرنچ‌پرس</button>
+    </div>
+
+    <div class="product-grid">
+      <article class="product-card" data-category="espresso">
+        <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=700&q=85" alt="Coffee beans">
+        <h3 data-fa="اسپرسو کلاسیک" data-en="Classic Espresso">اسپرسو کلاسیک</h3>
+        <p data-fa="طعم قوی و شکلاتی" data-en="Bold chocolate notes">طعم قوی و شکلاتی</p>
+        <strong>۴۸۰٬۰۰۰ تومان</strong>
+        <button class="add" data-name-fa="اسپرسو کلاسیک" data-name-en="Classic Espresso">افزودن به سبد +</button>
+      </article>
+
+      <article class="product-card" data-category="turkish">
+        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=700&q=85" alt="Turkish coffee">
+        <h3 data-fa="قهوه ترک اصیل" data-en="Turkish Coffee">قهوه ترک اصیل</h3>
+        <p data-fa="عطر ماندگار و بافت مخملی" data-en="Rich aroma and velvet texture">عطر ماندگار و بافت مخملی</p>
+        <strong>۳۹۰٬۰۰۰ تومان</strong>
+        <button class="add" data-name-fa="قهوه ترک اصیل" data-name-en="Turkish Coffee">افزودن به سبد +</button>
+      </article>
+
+      <article class="product-card" data-category="french">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=85" alt="Morning coffee">
+        <h3 data-fa="بلند صبحگاهی" data-en="Morning Blend">بلند صبحگاهی</h3>
+        <p data-fa="متعادل و خوش‌عطر" data-en="Balanced and aromatic">متعادل و خوش‌عطر</p>
+        <strong>۵۲۰٬۰۰۰ تومان</strong>
+        <button class="add" data-name-fa="بلند صبحگاهی" data-name-en="Morning Blend">افزودن به سبد +</button>
+      </article>
+
+      <article class="product-card" data-category="espresso">
+        <img src="https://images.unsplash.com/photo-1497515114629-f71d768fd07c?auto=format&fit=crop&w=700&q=85" alt="Dark roast">
+        <h3 data-fa="قهوه دارک روست" data-en="Dark Roast">قهوه دارک روست</h3>
+        <p data-fa="پرقدرت با نت دودی" data-en="Intense smoky notes">پرقدرت با نت دودی</p>
+        <strong>۴۶۰٬۰۰۰ تومان</strong>
+        <button class="add" data-name-fa="قهوه دارک روست" data-name-en="Dark Roast">افزودن به سبد +</button>
+      </article>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1000&q=85" alt="Coffee shop">
+    <div>
+      <span>OUR STORY</span>
+      <h2 id="aboutTitle">قهوه فقط یک نوشیدنی نیست!</h2>
+      <p id="aboutDesc">قهوه یعنی مکثی کوتاه، آرامشی عمیق و شروع یک روز زیبا. در اورورا هر فنجان داستان خودش را دارد.</p>
+    </div>
+  </section>
+
+  <footer>
+    <h2>AURORA COFFEE ☕</h2>
+    <p>Every cup tells a story.</p>
+    <p>© 2026 Aurora Coffee</p>
+  </footer>
+
+  <div class="cart-panel" id="cartPanel">
+    <button id="closeCart">✕</button>
+    <h2 id="cartTitle">سبد خرید من</h2>
+    <div id="cartItems">سبد خرید خالی است.</div>
+  </div>
+
+  <script src="products.js"></script>
+</body>
+</html>
